@@ -1,5 +1,8 @@
 This page describes an experiment conducted by [moritz](https://github.com/moritz/) that introduced templating to generated JSON for the GoCD JSON configuration plugin.
 
+A similar setup was created for the GRiSP project, using Mustache templating, and Erlang for pipeline creation by [nextl00p](https://github.com/nextl00p/).
+See [the generation logic](https://github.com/grisp/grisp-gocd-generator), [the generated pipelines](https://github.com/grisp/grisp-gocd-config) and [the build scripts](https:/github.com/grisp/grisp-gocd).
+
 ## Setup
 
 There are two git repositories:
